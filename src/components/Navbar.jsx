@@ -4,7 +4,7 @@ import { Link } from 'react-router-dom'
 const Navbar = () => {
     return (
         <div className='flex justify-between  bg-slate-700 p-5 text-white'>
-            <h1 className='font-bold text-3xl'>SN Store</h1>
+            <h1 className='font-bold text-3xl text-black'>SN Store</h1>
             <nav>
                 <ul className='flex gap-5'>
                     <Link to='/'><li className='font-medium  text-2xl   cursor-pointer  '>Home</li></Link>
