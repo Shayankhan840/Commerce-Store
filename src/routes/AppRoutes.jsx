@@ -7,7 +7,6 @@ import {
 import Navbar from "../components/Navbar";
 
 import Home from "../pages/home";
-import Login from "../pages/login";
 import Contact from "../pages/contact";
 import Carts from "../pages/carts";
 
@@ -35,12 +34,6 @@ const router = createBrowserRouter([
         index: true,
         element: <Home />
       },
-
-      {
-        path: 'login',
-        element: <Login />
-      },
-
       {
         path: 'carts',
         element: <Carts />

@@ -3,4 +3,8 @@
 html,
 body {
      background-color: beige
+     
+}
+.hide-scrollbar::-webkit-scrollbar{
+   display:none;
 }

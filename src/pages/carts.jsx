@@ -7,11 +7,11 @@ const carts = () => {
   const { cart, removeFromCart } = useContext(CartContext);
   return (
     cart.map((item, index) => (
-      <div className="main p-2 flex   justify-between flex-col ">
-        <div key={item.id} className='flex p-5 bg-amber-300   justify-between  rounded-2xl'>
+      <div className="main p-2 flex   justify-between flex-col">
+        <div key={item.id} className='flex p-5 bg-amber-300   justify-between  rounded-2xl '>
 
-          
-          <h3 className='font-bold text-2xl text-black flex gap-1'> <span className='text-2xl font-bold text-black flex gap-3'><p>{index+1}-</p>Title:</span>{item.title}</h3>
+
+          <h3 className='font-bold text-2xl text-black flex gap-1'> <span className='text-2xl font-bold text-black flex gap-3'><p>{index + 1}-</p>Title:</span>{item.title}</h3>
           <p className='font-bold text-2xl text-black'><span className='text-2xl  font-bold'>Price:</span>{item.price}</p>
           <p className='font-bold text-2xl text-black'><span className='text-2xl  font-bold'>Date&Time:</span>{item.time}</p>
 
