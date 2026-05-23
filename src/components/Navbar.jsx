@@ -4,17 +4,22 @@ import { useLocation } from "react-router-dom";
 import { FaCartShopping } from "react-icons/fa6";
 import { NavLink } from "react-router-dom";
 import { SearchContext } from "../context/searchContext";
+import { SiPanasonic } from "react-icons/si";
+import { CartContext } from "../context/CartContext";
+import products from "../mock/products";
 const Navbar = () => {
     const { search, setSearch } = useContext(SearchContext);
+    const { totalOfCart } = useContext(CartContext);
     const location = useLocation();
     const isHome = location.pathname === '/';
+    const isCart = location.pathname === '/carts'
     return (
         <div className="flex justify-between w-full bg-slate-700 p-4 text-white fixed top-0 items-center">
 
             <h1 className="font-bold text-3xl text-black">
                 SN Store
             </h1>
-
+            {isCart && (<span className="font-bold text-2xl text-black">Total: {totalOfCart}</span>)}
             {isHome && (<div className="search flex items-center">
                 <input
                     type="search"
