@@ -24,7 +24,7 @@ export const CartProvider = ({ children }) => {
             },
         ]);
     };
-        
+
     const totalOfCart = cart.reduce((total, item) => {
         return total + item.price;
     }, 0);
@@ -35,7 +35,7 @@ export const CartProvider = ({ children }) => {
 
     return (
         <CartContext.Provider
-            value={{ cart, setCart, addToCart, removeFromCart,  totalOfCart}}
+            value={{ cart, setCart, addToCart, removeFromCart, totalOfCart }}
         >
             {children}
         </CartContext.Provider>
